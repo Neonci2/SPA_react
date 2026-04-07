@@ -1,0 +1,77 @@
+.contatoPage {
+  border-top: 6px solid #a90707;
+  border-radius: 20px;
+  width: 700px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  -webkit-box-shadow: 0px 0px 31px 6px rgba(0, 0, 0, 0.28);
+  box-shadow: 0px 0px 31px 6px rgba(0, 0, 0, 0.28);
+}
+
+.title {
+  color: #4f0202;
+}
+
+.p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+  width: 80%;
+  padding-bottom: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.input {
+  padding: 12px;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.textarea {
+  padding: 12px;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.button {
+  background-color: #0ca60c;
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #014401;
+  transform: scale(1.02);
+}

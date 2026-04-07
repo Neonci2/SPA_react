@@ -1,0 +1,30 @@
+.homePage {
+  border-top: 6px solid #cc00ff;
+  border-radius: 20px;
+  width: 1000px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  -webkit-box-shadow: 0px 0px 31px 6px rgba(0, 0, 0, 0.28);
+  box-shadow: 0px 0px 31px 6px rgba(0, 0, 0, 0.28);
+}
+
+.title {
+  color: #6f0094;
+}
+
+.p {
+  font-size: 2rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 24px;
+}
